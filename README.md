@@ -28,3 +28,4 @@ Aspiring **IT System Integration & Cybersecurity** specialist based in Germany, 
 - **Email:** [your.email@example.com]
 - **LinkedIn:** [Optional: Add link once created]
 - **Location:** Baden-Württemberg, Germany
+**[SSH Log Bash Analyzer](https://github.com/Tennocon/ssh-log-bash-analyzer)** – Lightweight Bash script using standard Unix tools (`grep`, `awk`, `sort`, `uniq`) to analyze Linux SSH logs, flag top failed source IPs, and rank targeted usernames.
