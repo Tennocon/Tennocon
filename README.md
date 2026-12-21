@@ -29,3 +29,5 @@ Aspiring **IT System Integration & Cybersecurity** specialist based in Germany, 
 - **LinkedIn:** [Optional: Add link once created]
 - **Location:** Baden-Württemberg, Germany
 **[SSH Log Bash Analyzer](https://github.com/Tennocon/ssh-log-bash-analyzer)** – Lightweight Bash script using standard Unix tools (`grep`, `awk`, `sort`, `uniq`) to analyze Linux SSH logs, flag top failed source IPs, and rank targeted usernames(supports `invalid user` formats).
+- **[SSH Log Bash Analyzer](https://github.com/Tennocon/ssh-log-bash-analyzer)** – Lightweight Bash script using standard Unix tools (`grep`, `awk`, `sort`, `uniq`) to analyze Linux SSH authentication logs, flag top brute-force source IPs, and rank targeted usernames (supports `invalid user` formats).
+- **[Linux SysInfo Check](https://github.com/Tennocon/linux-sysinfo-check)** – Lightweight Bash system health check script reporting host info, disk usage with automated >80% threshold warnings, memory snapshot, and active processes.
